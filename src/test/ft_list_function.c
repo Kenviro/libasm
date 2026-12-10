@@ -11,9 +11,9 @@ int ft_strcmp(char *str1, char *str2);
 char *ft_strdup(char *str);
 
 void ft_list_push_front(t_list **list, void *data);
-void ft_list_sort(t_list **begin_list, int (*cmp)());
-void ft_list_remove_if(t_list **begin_list, void *data_ref, int (*cmp)(),
-					   void (*free_fct)(void *));
+void ft_list_sort(t_list **begin_list, int (*cmp)(char *, char *));
+void ft_list_remove_if(t_list **begin_list, void *data_ref,
+					   int (*cmp)(char *, char *), void (*free_fct)(void *));
 unsigned int ft_list_size(t_list *begin_list);
 
 void print_size(t_list *list)

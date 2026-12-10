@@ -36,7 +36,7 @@ clean:
 	@rm -f $(OBJ_ASM) $(OBJ_C)
 
 fclean: clean
-	@rm -f $(NAME) $(TEST_NAME)
+	@rm -f $(NAME) $(TEST_NAME) test.txt
 
 re: fclean all
 
