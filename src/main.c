@@ -8,6 +8,7 @@ void test_ft_read();
 void test_ft_strdup();
 void test_ft_atoi_base();
 void test_list_functions();
+void test_ft_simd_memchr();
 
 int main()
 {
@@ -34,6 +35,9 @@ int main()
 
 	printf("\n\n|| test list functions ||\n");
 	test_list_functions();
+
+	printf("\n\n|| test ft_simd_memchr ||\n");
+	test_ft_simd_memchr();
 
 	return 0;
 }
