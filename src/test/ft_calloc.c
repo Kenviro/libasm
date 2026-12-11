@@ -16,7 +16,7 @@ void test_ft_calloc()
 	}
 	printf("\n");
 	strcpy(test, "Hello world");
-	printf("test = %s\n", test);
+	printf("test data in = %s\n", test);
 	free(test);
 
 	printf("test overflow = %p\n", ft_calloc(3, SIZE_MAX));
